@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Rayan!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <canvas id="confetti-canvas"></canvas>
+        
+        <div class="birthday-card">
+            <div class="cake-container">
+                <div class="cake">
+                    <div class="candle">
+                        <div class="flame"></div>
+                    </div>
+                    <div class="frosting frosting-top"></div>
+                    <div class="frosting frosting-middle"></div>
+                    <div class="cake-layer layer-bottom"></div>
+                    <div class="cake-layer layer-middle"></div>
+                    <div class="cake-layer layer-top"></div>
+                </div>
+            </div>
+            
+            <h1 class="birthday-title">
+                <span class="word">Happy</span>
+                <span class="word">Birthday</span>
+                <span class="name">Rayuna!</span>
+            </h1>
+            
+            <div class="birthday-message">
+                <p class="message-line">On this special day, may all your dreams come true!</p>
+                <p class="message-line">You bring so much joy and happiness to everyone around you.</p>
+                <p class="message-line">Wishing you a year filled with success, laughter, and unforgettable moments!</p>
+            </div>
+            
+            <div class="balloons">
+                <div class="balloon balloon-1"></div>
+                <div class="balloon balloon-2"></div>
+                <div class="balloon balloon-3"></div>
+                <div class="balloon balloon-4"></div>
+                <div class="balloon balloon-5"></div>
+            </div>
+            
+            <button class="celebrate-btn" id="celebrateBtn">Celebrate!</button>
+            
+            <div class="age-counter">
+                <span class="age-number" id="ageNumber">0</span>
+            </div>
+            
+            <div class="wishes">
+                <div class="wish wish-1">🎂</div>
+                <div class="wish wish-3">🎁</div>
+                <div class="wish wish-5">⭐</div>
+            </div>
+        </div>
+        
+        <!-- Interactive Gifts Section -->
+        <div class="gifts-section">
+            <h2 class="section-title">Open Your Gifts!</h2>
+            <div class="gifts-container">
+                <div class="gift-box" id="gift1">
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-lid"></div>
+                    <div class="gift-message">Click me!</div>
+                </div>
+                <div class="gift-box" id="gift2">
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-lid"></div>
+                    <div class="gift-message">Click me!</div>
+                </div>
+                <div class="gift-box" id="gift3">
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-lid"></div>
+                    <div class="gift-message">Click me!</div>
+                </div>
+            </div>
+        </div>
+
+
+
+        
+        <!-- Video Section -->
+        <div class="video-section">
+            <h2 class="section-title">You look like the moon. Calm , distant, and quietly lighting up the dark</h2>
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <video 
+                        id="birthdayVideo" 
+                        class="birthday-video" 
+                        controls 
+                        poster=""
+                        preload="metadata">
+                        <source src="video/video_show.mp4" type="video/mp4">
+                        <source src="video.webm" type="video/webm">
+                        <source src="video.ogg" type="video/ogg">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-overlay"></div>
+                    <div class="play-icon" id="playIcon">▶</div>
+                </div>
+              
+            </div>
+        </div>
+        
+
+
+
+
+
+
+        <!-- Typing Message Section -->
+        <div class="typing-section">
+            <h2 class="section-title">Special Message</h2>
+            <div class="typing-container">
+                <p class="typing-text" id="typingText"></p>
+                <span class="typing-cursor">|</span>
+            </div>
+        </div>
+        
+        <!-- Memory Counter Section -->
+        <div class="memory-counter-section">
+            <h2 class="section-title">Special Counter</h2>
+            <div class="counters-grid">
+                <div class="counter-item">
+                    <div class="counter-number" id="friendshipDays">0</div>
+                    <div class="counter-label">Days of Amazing Friendship</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-number" id="memories">∞</div>
+                    <div class="counter-label">Beautiful Memories</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="stars"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
